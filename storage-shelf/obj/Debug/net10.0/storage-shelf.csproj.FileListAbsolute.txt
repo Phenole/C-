@@ -1,0 +1,14 @@
+C:\Users\christina.johansson\Documents\C#\storage-shelf\bin\Debug\net10.0\storage-shelf.exe
+C:\Users\christina.johansson\Documents\C#\storage-shelf\bin\Debug\net10.0\storage-shelf.deps.json
+C:\Users\christina.johansson\Documents\C#\storage-shelf\bin\Debug\net10.0\storage-shelf.runtimeconfig.json
+C:\Users\christina.johansson\Documents\C#\storage-shelf\bin\Debug\net10.0\storage-shelf.dll
+C:\Users\christina.johansson\Documents\C#\storage-shelf\bin\Debug\net10.0\storage-shelf.pdb
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\storage-shelf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\storage-shelf.AssemblyInfoInputs.cache
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\storage-shelf.AssemblyInfo.cs
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\storage-shelf.csproj.CoreCompileInputs.cache
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\storage-shelf.dll
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\refint\storage-shelf.dll
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\storage-shelf.pdb
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\storage-shelf.genruntimeconfig.cache
+C:\Users\christina.johansson\Documents\C#\storage-shelf\obj\Debug\net10.0\ref\storage-shelf.dll
